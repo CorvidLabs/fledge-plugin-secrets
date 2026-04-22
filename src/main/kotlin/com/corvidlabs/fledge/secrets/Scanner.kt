@@ -161,7 +161,7 @@ fun shannonEntropy(s: String): Double {
     return -freq.values.sumOf { count ->
         val p = count / len
         p * ln(p) / ln(2.0)
-    }
+    } + 0.0
 }
 
 fun redact(s: String): String {
