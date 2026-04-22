@@ -1,0 +1,9 @@
+[project]
+name = "fledge-plugin-secrets"
+description = "Secret scanner plugin for fledge"
+
+[tasks]
+build = "gradle jar"
+test = "gradle test"
+lint = "gradle check"
+clean = "gradle clean"
